@@ -1,6 +1,6 @@
 # 04 · 数据生命周期与权限
 
-[返回首页](../README.md) · [验收清单](../templates/acceptance.md)
+[返回首页](../README.md) · [验收场景](acceptance.md)
 
 ## 建表前完成删除矩阵
 

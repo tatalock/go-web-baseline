@@ -1,6 +1,6 @@
 # 06 · 验证、发布与回滚
 
-[返回首页](../README.md) · [验收清单](../templates/acceptance.md)
+[返回首页](../README.md) · [验收场景](acceptance.md)
 
 ## 变更进入主分支前
 
